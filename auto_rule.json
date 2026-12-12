@@ -1,0 +1,9 @@
+{
+  "roi_a": null,
+  "roi_b": null,
+  "cmp": "A > B",
+  "inverse_mode": "auto",
+  "interval": 0.1,
+  "target": "全部轨迹",
+  "else_target": "不执行"
+}

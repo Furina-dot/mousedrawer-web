@@ -1,0 +1,19 @@
+{
+  "speed": 15.0,
+  "step_size": 5,
+  "countdown": 0,
+  "traj_interval": 1.0,
+  "record_interval": 30,
+  "record_countdown": 3,
+  "record_stop_key": "F8",
+  "trace": true,
+  "trace_color": "#00FFFF",
+  "loop": true,
+  "humanize": true,
+  "smooth": false,
+  "smooth_level": 2,
+  "draw_order": "顺序",
+  "trace_width": 3,
+  "trace_mark": true,
+  "mad_dog": false
+}
